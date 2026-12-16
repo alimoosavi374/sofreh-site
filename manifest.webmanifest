@@ -1,0 +1,19 @@
+{
+  "name": "سفره | دستیار غذای روزانه",
+  "short_name": "سفره",
+  "description": "کتاب دستور پخت ایرانی، پیدا کردن غذا با مواد یخچال و برنامه‌ریز هفتگی صبحانه، ناهار و شام.",
+  "dir": "rtl",
+  "lang": "fa",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf3e4",
+  "theme_color": "#0b5641",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
