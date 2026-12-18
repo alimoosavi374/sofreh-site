@@ -1,39 +1,39 @@
 {
   "name": "سفره",
-  "version": "1.12",
-  "generatedAt": "2026-12-16T17:42:06.855Z",
+  "version": "1.13",
+  "generatedAt": "2026-12-18T10:11:45.648Z",
   "counts": {
-    "total": 1119,
-    "iranian": 284,
+    "total": 1128,
+    "iranian": 293,
     "nonIranian": 835,
-    "diet": 30,
-    "localPhotos": 199
+    "diet": 34,
+    "localPhotos": 195
   },
   "catalog": {
-    "generatedAt": "2026-12-16T12:02:49.973Z",
+    "generatedAt": "2026-12-17T18:18:32.886Z",
     "counts": {
-      "total": 1119,
-      "iranian": 284,
+      "total": 1128,
+      "iranian": 293,
       "nonIranian": 835,
-      "diet": 30,
-      "localPhotos": 199
+      "diet": 34,
+      "localPhotos": 195
     }
   },
   "apks": [
     {
       "id": "lite",
-      "file": "Sofreh-Store-Lite-1.12.apk",
-      "size": 4483970
+      "file": "Sofreh-Store-Lite-1.13.apk",
+      "size": 6401558
     },
     {
       "id": "store",
-      "file": "Sofreh-Store-1.12.apk",
-      "size": 20305506
+      "file": "Sofreh-Store-1.13.apk",
+      "size": 22013393
     },
     {
       "id": "full",
-      "file": "Sofreh-1.12.apk",
-      "size": 20303021
+      "file": "Sofreh-1.13.apk",
+      "size": 22010864
     }
   ]
 }
