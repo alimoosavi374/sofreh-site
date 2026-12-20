@@ -1,7 +1,7 @@
 {
   "name": "سفره",
-  "version": "1.14",
-  "generatedAt": "2026-12-20T15:53:33.933Z",
+  "version": "1.15",
+  "generatedAt": "2026-12-20T20:58:25.696Z",
   "counts": {
     "total": 1128,
     "iranian": 293,
@@ -22,18 +22,18 @@
   "apks": [
     {
       "id": "lite",
-      "file": "Sofreh-Store-Lite-1.14.apk",
-      "size": 6402859
+      "file": "Sofreh-Store-Lite-1.15.apk",
+      "size": 6408271
     },
     {
       "id": "store",
-      "file": "Sofreh-Store-1.14.apk",
-      "size": 22014636
+      "file": "Sofreh-Store-1.15.apk",
+      "size": 22020124
     },
     {
       "id": "full",
-      "file": "Sofreh-1.14.apk",
-      "size": 22012029
+      "file": "Sofreh-1.15.apk",
+      "size": 22017525
     }
   ]
 }
