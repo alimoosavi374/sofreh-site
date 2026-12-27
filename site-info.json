@@ -1,8 +1,8 @@
 {
   "name": "سفره",
-  "version": "1.19",
-  "appVersion": "1.19.0",
-  "generatedAt": "2026-12-27T18:39:46.686Z",
+  "version": "1.20",
+  "appVersion": "1.20.0",
+  "generatedAt": "2026-12-27T19:17:56.867Z",
   "counts": {
     "total": 1128,
     "iranian": 293,
@@ -11,7 +11,7 @@
     "localPhotos": 195
   },
   "catalog": {
-    "generatedAt": "2026-12-27T18:33:24.778Z",
+    "generatedAt": "2026-12-27T19:06:32.111Z",
     "counts": {
       "total": 1128,
       "iranian": 293,
@@ -23,9 +23,9 @@
   "apks": [
     {
       "id": "android",
-      "file": "Sofreh-1.19.apk",
-      "url": "downloads/Sofreh-1.19.apk",
-      "size": 4494215
+      "file": "Sofreh-1.20.apk",
+      "url": "downloads/Sofreh-1.20.apk",
+      "size": 4494219
     }
   ]
 }
