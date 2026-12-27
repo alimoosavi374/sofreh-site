@@ -6,7 +6,7 @@
  * the catalogue available after the first successful visit, so the site (and
  * the app that loads it) also opens without a network connection.
  */
-const VERSION = 'sofreh-site-v1.17.0';
+const VERSION = 'sofreh-site-v1.18.0';
 const SHELL = [
   './',
   './index.html',
@@ -48,6 +48,8 @@ function isStaticAsset(url) {
   return (
     url.pathname.includes('/assets/') ||
     url.pathname.includes('/food-photos/') ||
+    url.pathname.includes('/api/recipe-details/') ||
+    url.pathname.endsWith('/api/catalog-index.json') ||
     url.pathname.endsWith('/api/catalog.json') ||
     /\.(?:css|js|png|jpe?g|webp|avif|svg|woff2?|json|webmanifest)$/i.test(url.pathname)
   );
@@ -81,8 +83,11 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Catalogue and API-like JSON on a static host: network first, cache fallback.
-  if (url.pathname.endsWith('/api/catalog.json')) {
+  // Catalogue (index and full) on a static host: network first, cache fallback.
+  if (
+    url.pathname.endsWith('/api/catalog-index.json') ||
+    url.pathname.endsWith('/api/catalog.json')
+  ) {
     event.respondWith(
       fetch(request)
         .then((response) => {
