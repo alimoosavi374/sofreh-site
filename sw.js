@@ -6,7 +6,7 @@
  * the catalogue available after the first successful visit, so the site (and
  * the app that loads it) also opens without a network connection.
  */
-const VERSION = 'sofreh-site-v1.21.0';
+const VERSION = 'sofreh-site-v1.22.0';
 const SHELL = [
   './',
   './index.html',
