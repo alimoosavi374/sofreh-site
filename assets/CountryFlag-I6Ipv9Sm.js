@@ -1,0 +1,1 @@
+import{w as e}from"./index-BbfiywrU.js";var t=e();function n({code:e,flag:n,className:r=``}){return(0,t.jsx)(`span`,{className:`country-flag ${r}`,"aria-hidden":`true`,children:n??e??`🌍`})}export{n as t};
